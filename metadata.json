@@ -1,0 +1,6 @@
+{
+  "name": "Digital Twin Financial Shadow System",
+  "description": "A comprehensive final-year DBMS project including 10 relational tables, 30 analytical queries, views, procedures, triggers, and a live financial shadow dashboard. Student: Tanguturu Someswari (23711A0560).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
